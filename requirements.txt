@@ -1,5 +1,5 @@
-fastapi==0.142.2
-uvicorn==0.54.0
-python-multipart==0.0.32
+fastapi==0.165.1
+uvicorn==0.55.0
+python-multipart==0.0.34
 qrcode==8.2
-pillow==12.3.0
+pillow==13.0.0
